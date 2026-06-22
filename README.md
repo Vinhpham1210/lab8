@@ -19,7 +19,7 @@ pip install -r requirements.txt
 python run_lab8_demo.py
 uvicorn app:app --reload --host 0.0.0.0 --port 8000
 Mở trình duyệt và truy cập: http://127.0.0.1:8000/
+<img width="1915" height="907" alt="image" src="https://github.com/user-attachments/assets/c2f6b516-8586-4323-81cb-f09163a7b5c0" />
+<img width="1918" height="887" alt="image" src="https://github.com/user-attachments/assets/abf02261-edd2-44d5-b960-62ea34de9c2a" />
+<img width="1917" height="910" alt="image" src="https://github.com/user-attachments/assets/1f3f12c8-63d5-42d9-b837-7580e485a6bf" />
 
-<img width="1802" height="860" alt="image" src="https://github.com/user-attachments/assets/b7e03d49-7d6b-4727-b1e7-41700bcf79f3" />
-<img width="1855" height="856" alt="image" src="https://github.com/user-attachments/assets/58fec753-d0a4-43e2-b320-2c7982b76e34" />
-<img width="1822" height="865" alt="image" src="https://github.com/user-attachments/assets/52311a70-fb30-4303-a416-0b04bbc34976" />
