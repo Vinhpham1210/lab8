@@ -1,37 +1,25 @@
+# 🔬 Lab 8 v3 - LLM Reasoning & Context-aware Decision for AIoT
 
-# Lab 8 v3 - LLM Reasoning & Context-aware Decision for AIoT
+## 🚀 Chạy nhanh (Quick Start)
 
-## Chạy nhanh
+Bạn có thể thiết lập và khởi chạy dự án nhanh chóng bằng các lệnh sau:
 
 ```bash
+# 1. Tạo môi trường ảo
 python -m venv .venv
-# Windows
+
+# 2. Kích hoạt môi trường
+# Đối với Windows:
 .venv\Scripts\activate
-# macOS/Linux
+# Đối với macOS/Linux:
 source .venv/bin/activate
+
+# 3. Cài đặt thư viện và khởi chạy
 pip install -r requirements.txt
 python run_lab8_demo.py
 uvicorn app:app --reload --host 0.0.0.0 --port 8000
-```
+Mở trình duyệt và truy cập: http://127.0.0.1:8000/
 
-Mở trình duyệt: http://127.0.0.1:8000/
-<img width="1918" height="967" alt="image" src="https://github.com/user-attachments/assets/3635cf3c-22d8-4129-9148-6f3c6fe567cf" />
-
-
-## Ý tưởng chính
-
-Dashboard có ba tầng so sánh:
-<img width="1562" height="307" alt="image" src="https://github.com/user-attachments/assets/fa5bd28e-cf50-4575-9368-5eab81d539c0" />
-
-1. Sensor only: chỉ cảm biến và rule cứng.
-2. Sensor + AI models: thêm evidence từ Lab 3 anomaly, Lab 4 forecasting, Lab 6 motion/camera, Lab 7 vision.
-3. Sensor + AI models + LLM: LLM tổng hợp context, giải thích, trả JSON decision, sau đó safety gate kiểm tra.
-
-## Chế độ chạy LLM
-
-- `mock`: luôn chạy được, không cần Internet/API key/Ollama.
-- `local`: gọi Ollama tại `http://localhost:11434`, ví dụ model `qwen3:1.7b`.
-- `api`: placeholder/fallback để giảng viên gắn API cloud nếu muốn.
-<img width="1897" height="930" alt="image" src="https://github.com/user-attachments/assets/37042918-db8f-461a-9cfa-19640fe82b17" />
-<img width="1915" height="960" alt="image" src="https://github.com/user-attachments/assets/e1d90a89-7a57-4e1e-8b1a-a49a25a62459" />
-
+<img width="1802" height="860" alt="image" src="https://github.com/user-attachments/assets/b7e03d49-7d6b-4727-b1e7-41700bcf79f3" />
+<img width="1855" height="856" alt="image" src="https://github.com/user-attachments/assets/58fec753-d0a4-43e2-b320-2c7982b76e34" />
+<img width="1822" height="865" alt="image" src="https://github.com/user-attachments/assets/52311a70-fb30-4303-a416-0b04bbc34976" />
