@@ -14,7 +14,9 @@ python -m venv .venv
 # Đối với macOS/Linux:
 source .venv/bin/activate
 
-# 3. Cài đặt thư viện và khởi chạy
+### 3. Cài đặt thư viện và khởi chạy
+
+```bash
 pip install -r requirements.txt
 python run_lab8_demo.py
 uvicorn app:app --reload --host 0.0.0.0 --port 8000
